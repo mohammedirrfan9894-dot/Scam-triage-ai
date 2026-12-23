@@ -1,0 +1,15 @@
+text,label,category
+"Your SBI KYC is expired. Click bit.ly/kyc-update within 2 hours or account will be blocked.",scam,Bank/KYC
+"Urgent: Your electricity power will be disconnected tonight at 9:30 PM. Call 9876543210 immediately.",scam,Utility Fraud
+"Congratulations! You won Rs 50,000 in the Diwali lucky draw. Send OTP to claim your prize.",scam,Lottery/Prize
+"Part-time job offer: Earn Rs 5000 daily by liking YouTube videos. Message us on Telegram now.",scam,Fake Job
+"Bro ungaloda SBI account block aagidum, udane indha link click panni KYC update pannunga.",scam,Bank/KYC
+"Ungalukku Rs 25,000 lottery vizhundhurukku, claim panna indha number ku call pannunga.",scam,Lottery/Prize
+"Parcel return aagidum bro, address confirm panna Rs 50 pay pannunga indha link la.",scam,Delivery/Parcel
+"Alert: Suspicious login detected on your UPI account. Share 6-digit OTP to cancel transaction.",scam,OTP Fraud
+"Bro naale college 8am class irukka?",safe,Normal
+"Mom sent Rs 500 via GPay, check pannitu sollu.",safe,Normal
+"Naan 5 mins la bus stop ku vandhuduren, wait pannu.",safe,Normal
+"Dinner ready aaiducha? I'll reach home by 9:15 PM after work.",safe,Normal
+"Your Jio prepaid recharge of Rs 299 is successful. Validity: 28 days.",safe,Normal
+"Order #402-991827 has been delivered. Thank you for shopping with Amazon.",safe,Normal
