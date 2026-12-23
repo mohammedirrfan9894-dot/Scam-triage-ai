@@ -181,4 +181,4 @@ if analyze_clicked:
                     except Exception as e:
                         st.error(f"Could not generate AI explanation: {e}")
             else:
-                st.warning("Missing GEMINI_API_KEY.
+                st.warning("Missing GEMINI_API_KEY. Add it in app secrets to enable the AI threat breakdown.")
