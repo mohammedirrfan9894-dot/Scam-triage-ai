@@ -92,8 +92,12 @@ def load_artifacts():
 model, vectorizer = load_artifacts()
 
 # 5. Configure Gemini API Client
-api_key = st.secrets.get("GEMINI_API_KEY", os.environ.get("GEMINI_API_KEY"))
-client = genai.Client(api_key=api_key) if api_key else None
+api_key = os.environ.get("GEMINI_API_KEY")
+if not api_key:
+    try:
+        api_key = st.secrets.get("GEMINI_API_KEY")
+    except Exception:
+        api_key = Noneclient = genai.Client(api_key=api_key) if api_key else None
 
 # 6. Input State Management
 if "msg_input" not in st.session_state:
